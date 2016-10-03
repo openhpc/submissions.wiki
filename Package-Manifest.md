@@ -18,3 +18,17 @@ Administrative Tools
 | ohpc-release                                                                                                                                                                             | 1.1     | OpenHPC release files. https://github.com/openhpc/ohpc                                                |
 | pdsh-ohpc                                                                                                                                                                                | 2.31    | Parallel remote shell program. http://sourceforge.net/projects/pdsh                                   |
 | prun-ohpc                                                                                                                                                                                | 1.0     | Convenience utility for parallel job launch. https://github.com/openhpc/ohpc                          |
+
+
+Provisioning Tools
+
+| RPM Package Name               | Version | Info/URL                                                          |
+|--------------------------------|---------|-------------------------------------------------------------------|
+| warewulf-cluster-node-ohpc     | 3.6     | Tools used for clustering with Warewulf.  http://warewulf.lbl.gov |
+| warewulf-cluster-ohpc          | 3.6     | Tools used for clustering with Warewulf.  http://warewulf.lbl.gov |
+| warewulf-common-ohpc           | 3.6     | A suite of tools for clustering.  http://warewulf.lbl.gov         |
+| warewulf-ipmi-ohpc             | 3.6     | IPMI Module for Warewulf.  http://warewulf.lbl.gov                |
+| warewulf-nhc-ohpc              | 1.4.1   | Warewulf Node Health Check System.  http://warewulf.lbl.gov       |
+| warewulf-provision-ohpc        | 3.6     | Warewulf - Provisioning Module.  http://warewulf.lbl.gov          |
+| warewulf-provision-server-ohpc | 3.6     | Warewulf - Provisioning Module - Server.  http://warewulf.lbl.gov |
+| warewulf-vnfs-ohpc             | 3.6     | Warewulf VNFS Module.  http://warewulf.lbl.gov                    |
