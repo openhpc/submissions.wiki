@@ -66,3 +66,15 @@ MPI Families
 | intel-mpi-devel-ohpc                   | 2016    | OpenHPC compatability package for Intel(R) MPI Library.  https://github.com/openhpc/ohpc |
 | mvapich2-gnu-ohpc  mvapich2-intel-ohpc | 2.1     | OSU MVAPICH2 MPI implementation.  http://mvapich.cse.ohio-state.edu/overview/mvapich2    |
 | openmpi-gnu-ohpc  openmpi-intel-ohpc   | 1.10.2  | A powerful implementation of MPI. http://www.open-mpi.org                                |
+
+Development Tools
+
+| RPM Package Name                                             | Version | Info/URL                                                                                                        |
+|--------------------------------------------------------------|---------|-----------------------------------------------------------------------------------------------------------------|
+| R_base-ohpc                                                  | 3.2.3   | R is a language and environment for statistical computing and graphics (S-Plus like).  http://www.r-project.org |
+| autoconf-ohpc                                                | 2.69    | A GNU tool for automatically configuring source code. http://www.gnu.org/software/autoconf                      |
+| automake-ohpc                                                | 1.15    | A GNU tool for automatically creating Makefiles. http://www.gnu.org/software/automake                           |
+| libtool-ohpc                                                 | 2.4.6   | The GNU Portable Library Tool. http://www.gnu.org/software/libtool                                              |
+| python-numpy-gnu-ohpc python-numpy-intel-ohpc                | 1.10.2  | NumPy array processing for numbers strings records and objects.  http://sourceforge.net/projects/numpy          |
+| python-scipy-gnu-mvapich2-ohpc python-scipy-gnu-openmpi-ohpc | 0.16.1  | Scientific Tools for Python. http://www.scipy.org                                                               |
+| valgrind-ohpc                                                | 3.10.1  | Valgrind Memory Debugger. http://www.valgrind.org                                                               |
