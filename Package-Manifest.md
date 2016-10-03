@@ -32,3 +32,22 @@ Provisioning Tools
 | warewulf-provision-ohpc        | 3.6     | Warewulf - Provisioning Module.  http://warewulf.lbl.gov          |
 | warewulf-provision-server-ohpc | 3.6     | Warewulf - Provisioning Module - Server.  http://warewulf.lbl.gov |
 | warewulf-vnfs-ohpc             | 3.6     | Warewulf VNFS Module.  http://warewulf.lbl.gov                    |
+
+
+Resource Management Tools
+
+| RPM Package Name          | Version | Info/URL                                                                               |
+|---------------------------|---------|----------------------------------------------------------------------------------------|
+| munge-ohpc                | 0.5.11  | MUNGE authentication service. http://dun.github.io/munge                               |
+| slurm-devel-ohpc          | 15.08.7 | Development package for Slurm. http://slurm.schedmd.com                                |
+| slurm-munge-ohpc          | 15.08.7 | Slurm authentication and crypto implementation using Munge. http://slurm.schedmd.com   |
+| slurm-ohpc                | 15.08.7 | Slurm Workload Manager. http://slurm.schedmd.com                                       |
+| slurm-pam_slurm-ohpc      | 15.08.7 | PAM module for restricting access to compute nodes via Slurm. http://slurm.schedmd.com |
+| slurm-perlapi-ohpc        | 15.08.7 | Perl API to Slurm. http://slurm.schedmd.com                                            |
+| slurm-plugins-ohpc        | 15.08.7 | Slurm plugins (loadable shared objects). http://slurm.schedmd.com                      |
+| slurm-sjobexit-ohpc       | 15.08.7 | Slurm job exit code management tools. http://slurm.schedmd.com                         |
+| slurm-sjstat-ohpc         | 15.08.7 | Perl tool to print Slurm job state information. http://slurm.schedmd.com               |
+| slurm-slurmdb-direct-ohpc | 15.08.7 | Wrappers to write directly to the slurmdb. http://slurm.schedmd.com                    |
+| slurm-slurmdbd-ohpc       | 15.08.7 | Slurm database daemon. http://slurm.schedmd.com                                        |
+| slurm-sql-ohpc            | 15.08.7 | Slurm SQL support. http://slurm.schedmd.com                                            |
+| slurm-torque-ohpc         | 15.08.7 | Torque/PBS wrappers for transition from Torque/PBS to Slurm. http://slurm.schedmd.com  |
