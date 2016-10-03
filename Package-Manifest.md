@@ -113,3 +113,18 @@ I/O Libraries
 | netcdf-fortran-gnu-impi-ohpc  netcdf-fortran-gnu-mvapich2-ohpc  netcdf-fortran-gnu-openmpi-ohpc  netcdf-fortran-intel-impi-ohpc  netcdf-fortran-intel-mvapich2-ohpc  netcdf-fortran-intel-openmpi-ohpc | 4.4.3   | Fortran Libraries for the Unidata network Common Data Form.  http://www.unidata.ucar.edu/software/netcdf |
 | netcdf-gnu-impi-ohpc  netcdf-gnu-mvapich2-ohpc  netcdf-gnu-openmpi-ohpc  netcdf-intel-impi-ohpc  netcdf-intel-mvapich2-ohpc  netcdf-intel-openmpi-ohpc                                                 | 4.4.0   | C Libraries for the Unidata network Common Data Form.  http://www.unidata.ucar.edu/software/netcdf       |
 | phdf5-gnu-impi-ohpc  phdf5-gnu-mvapich2-ohpc  phdf5-gnu-openmpi-ohpc  phdf5-intel-impi-ohpc  phdf5-intel-mvapich2-ohpc  phdf5-intel-openmpi-ohpc                                                       | 1.8.16  | A general purpose library and file format for storing scientific data.  http://www.hdfgroup.org/HDF5     |
+
+Runtimes
+
+| RPM Package Name            | Version | Info/URL                                                                              |
+|-----------------------------|---------|---------------------------------------------------------------------------------------|
+| ocr-gnu-ohpc ocr-intel-ohpc | 1.0.1   | Open Community Runtime (OCR) for shared memory. https://xstack.exascale-tech.com/wiki |
+
+Serial Libraries
+
+| RPM Package Name                     | Version | Info/URL                                                                                                            |
+|--------------------------------------|---------|---------------------------------------------------------------------------------------------------------------------|
+| gsl-gnu-ohpc                         | 2.1     | GNU Scientific Library (GSL).  http://www.gnu.org/software/gsl                                                      |
+| metis-gnu-ohpc  metis-intel-ohpc     | 5.1.0   | Serial Graph Partitioning and Fill-reducing Matrix Ordering.  http://glaros.dtc.umn.edu/gkhome/metis/metis/overview |
+| openblas-gnu-ohpc                    | 0.2.15  | An optimized BLAS library based on GotoBLAS2.  http://www.openblas.net                                              |
+| superlu-gnu-ohpc  superlu-intel-ohpc | 5.1     | A general purpose library for the direct solution of linear equations.  http://crd.lbl.gov/~xiaoye/SuperLU          |
