@@ -96,3 +96,20 @@ Distro Support Packages/Dpendencies
 | lua-bit-ohpc        | 1.0.2   | Module for Lua which adds bitwise operations on numbers.  http://bitop.luajit.org           |
 | lua-filesystem-ohpc | 1.6.3   | Lua library to Access Directories and Files.  http://keplerproject.github.com/luafilesystem |
 | lua-posix-ohpc      | 33.2.1  | POSIX library for Lua. https://github.com/luaposix/luaposix                                 |
+
+Lustre
+
+| RPM Package Name   | Version | Info/URL                                        |
+|--------------------|---------|-------------------------------------------------|
+| lustre-client-ohpc | 2.8.0   | Lustre File System. https://wiki.hpdd.intel.com |
+
+I/O Libraries
+
+| RPM Package Name                                                                                                                                                                                       | Version | Info/URL                                                                                                 |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------------------------------------------------------------------------|
+| adios-gnu-impi-ohpc  adios-gnu-mvapich2-ohpc  adios-gnu-openmpi-ohpc  adios-intel-impi-ohpc  adios-intel-mvapich2-ohpc  adios-intel-openmpi-ohpc                                                       | 1.9.0   | The Adaptable IO System (ADIOS).  http://www.olcf.ornl.gov/center-projects/adios                         |
+| hdf5-gnu-ohpc  hdf5-intel-ohpc                                                                                                                                                                         | 1.8.16  | A general purpose library and file format for storing scientific data.  http://www.hdfgroup.org/HDF5     |
+| netcdf-cxx-gnu-impi-ohpc  netcdf-cxx-gnu-mvapich2-ohpc  netcdf-cxx-gnu-openmpi-ohpc  netcdf-cxx-intel-impi-ohpc  netcdf-cxx-intel-mvapich2-ohpc  netcdf-cxx-intel-openmpi-ohpc                         | 4.2.1   | C++ Libraries for the Unidata network Common Data Form.  http://www.unidata.ucar.edu/software/netcdf     |
+| netcdf-fortran-gnu-impi-ohpc  netcdf-fortran-gnu-mvapich2-ohpc  netcdf-fortran-gnu-openmpi-ohpc  netcdf-fortran-intel-impi-ohpc  netcdf-fortran-intel-mvapich2-ohpc  netcdf-fortran-intel-openmpi-ohpc | 4.4.3   | Fortran Libraries for the Unidata network Common Data Form.  http://www.unidata.ucar.edu/software/netcdf |
+| netcdf-gnu-impi-ohpc  netcdf-gnu-mvapich2-ohpc  netcdf-gnu-openmpi-ohpc  netcdf-intel-impi-ohpc  netcdf-intel-mvapich2-ohpc  netcdf-intel-openmpi-ohpc                                                 | 4.4.0   | C Libraries for the Unidata network Common Data Form.  http://www.unidata.ucar.edu/software/netcdf       |
+| phdf5-gnu-impi-ohpc  phdf5-gnu-mvapich2-ohpc  phdf5-gnu-openmpi-ohpc  phdf5-intel-impi-ohpc  phdf5-intel-mvapich2-ohpc  phdf5-intel-openmpi-ohpc                                                       | 1.8.16  | A general purpose library and file format for storing scientific data.  http://www.hdfgroup.org/HDF5     |
