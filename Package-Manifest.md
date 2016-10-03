@@ -51,3 +51,18 @@ Resource Management Tools
 | slurm-slurmdbd-ohpc       | 15.08.7 | Slurm database daemon. http://slurm.schedmd.com                                        |
 | slurm-sql-ohpc            | 15.08.7 | Slurm SQL support. http://slurm.schedmd.com                                            |
 | slurm-torque-ohpc         | 15.08.7 | Torque/PBS wrappers for transition from Torque/PBS to Slurm. http://slurm.schedmd.com  |
+
+Compiler Toolchains
+
+| RPM Package Name           | Version | Info/URL                                                                                        |
+|----------------------------|---------|-------------------------------------------------------------------------------------------------|
+| gnu-compilers-ohpc         | 5.3.0   | The GNU C Compiler and Support Files. http://gcc.gnu.org                                        |
+| intel-compilers-devel-ohpc | 2016    | OpenHPC compatability package for Intel(R) Parallel Studio XE.  https://github.com/openhpc/ohpc |
+
+MPI Families
+
+| RPM Package Name                       | Version | Info/URL                                                                                 |
+|----------------------------------------|---------|------------------------------------------------------------------------------------------|
+| intel-mpi-devel-ohpc                   | 2016    | OpenHPC compatability package for Intel(R) MPI Library.  https://github.com/openhpc/ohpc |
+| mvapich2-gnu-ohpc  mvapich2-intel-ohpc | 2.1     | OSU MVAPICH2 MPI implementation.  http://mvapich.cse.ohio-state.edu/overview/mvapich2    |
+| openmpi-gnu-ohpc  openmpi-intel-ohpc   | 1.10.2  | A powerful implementation of MPI. http://www.open-mpi.org                                |
