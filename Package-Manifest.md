@@ -78,3 +78,13 @@ Development Tools
 | python-numpy-gnu-ohpc python-numpy-intel-ohpc                | 1.10.2  | NumPy array processing for numbers strings records and objects.  http://sourceforge.net/projects/numpy          |
 | python-scipy-gnu-mvapich2-ohpc python-scipy-gnu-openmpi-ohpc | 0.16.1  | Scientific Tools for Python. http://www.scipy.org                                                               |
 | valgrind-ohpc                                                | 3.10.1  | Valgrind Memory Debugger. http://www.valgrind.org                                                               |
+
+Performance Analysis Tools
+
+| RPM Package Name                                                                                                                           | Version | Info/URL                                                                                          |
+|--------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------------------------|
+| imb-gnu-impi-ohpc  imb-gnu-mvapich2-ohpc  imb-gnu-openmpi-ohpc  imb-intel-impi-ohpc  imb-intel-mvapich2-ohpc  imb-intel-openmpi-ohpc       | 4.1     | Intel MPI Benchmarks (IMB).  https://software.intel.com/en-us/articles/intel-mpi-benchmarks       |
+| mpiP-gnu-impi-ohpc  mpiP-gnu-mvapich2-ohpc  mpiP-gnu-openmpi-ohpc  mpiP-intel-impi-ohpc  mpiP-intel-mvapich2-ohpc  mpiP-intel-openmpi-ohpc | 3.4.1   | mpiP: a lightweight profiling library for MPI applications.  http://mpip.sourceforge.net          |
+| papi-ohpc                                                                                                                                  | 5.4.1   | Performance Application Programming Interface.  http://icl.cs.utk.edu/papi                        |
+| pdtoolkit-gnu-ohpc  pdtoolkit-intel-ohpc                                                                                                   | 3.21    | PDT is a framework for analyzing source code.  http://www.cs.uoregon.edu/Research/pdt             |
+| tau-gnu-impi-ohpc  tau-gnu-mvapich2-ohpc  tau-gnu-openmpi-ohpc  tau-intel-impi-ohpc  tau-intel-mvapich2-ohpc  tau-intel-openmpi-ohpc       | 2.25    | Tuning and Analysis Utilities Profiling Package.  http://www.cs.uoregon.edu/research/tau/home.php |
