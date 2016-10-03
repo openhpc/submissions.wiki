@@ -88,3 +88,11 @@ Performance Analysis Tools
 | papi-ohpc                                                                                                                                  | 5.4.1   | Performance Application Programming Interface.  http://icl.cs.utk.edu/papi                        |
 | pdtoolkit-gnu-ohpc  pdtoolkit-intel-ohpc                                                                                                   | 3.21    | PDT is a framework for analyzing source code.  http://www.cs.uoregon.edu/Research/pdt             |
 | tau-gnu-impi-ohpc  tau-gnu-mvapich2-ohpc  tau-gnu-openmpi-ohpc  tau-intel-impi-ohpc  tau-intel-mvapich2-ohpc  tau-intel-openmpi-ohpc       | 2.25    | Tuning and Analysis Utilities Profiling Package.  http://www.cs.uoregon.edu/research/tau/home.php |
+
+Distro Support Packages/Dpendencies
+
+| RPM Package Name    | Version | Info/URL                                                                                    |
+|---------------------|---------|---------------------------------------------------------------------------------------------|
+| lua-bit-ohpc        | 1.0.2   | Module for Lua which adds bitwise operations on numbers.  http://bitop.luajit.org           |
+| lua-filesystem-ohpc | 1.6.3   | Lua library to Access Directories and Files.  http://keplerproject.github.com/luafilesystem |
+| lua-posix-ohpc      | 33.2.1  | POSIX library for Lua. https://github.com/luaposix/luaposix                                 |
